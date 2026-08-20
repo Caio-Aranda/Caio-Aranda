@@ -1,7 +1,7 @@
 # 👩🏻‍💻 Caio Aranda
 
 **`Desenvolvedor`**
-Meu nome é Caio Henrique Aranda Sumida, tenho 21 anos e sou de Presidente Prudente, SP. Atualmente, curso Sistemas de Informação na Universidade do Oeste Paulista (Unoeste) e estou à procura de uma oportunidade como desenvolvedor back-end júnior
+Meu nome é Caio Henrique Aranda Sumida, tenho 21 anos e sou de Presidente Prudente, SP. Atualmente, curso Sistemas de Informação na Universidade do Oeste Paulista (Unoeste) e estou à procura de uma oportunidade na área de desenvolvimento
 
 ---
 
