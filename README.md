@@ -39,16 +39,16 @@
       <sub><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Electron</code> <code>React</code></sub>
     </td>
     <td width="50%" valign="top">
-      <b>🌎 <a href="https://github.com/Caio-Aranda/aspnet-cidades-api">aspnet-cidades-api</a></b><br/>
-      <sub>API REST com importação de CSV, CRUD e OpenAPI.</sub><br/>
-      <sub><code>C#</code> <code>.NET 10</code> <code>MySQL</code></sub>
+      <b>📱 Casecell-ERP</b> <sub>🔒 privado</sub><br/>
+      <sub>ERP para lojas de celulares com assistência técnica: ordens de serviço, estoque, compras e caixa.</sub><br/>
+      <sub><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Spring Boot</code> <code>PostgreSQL</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>💈 <a href="https://github.com/Caio-Aranda/barbershop-saas">barbershop-saas</a></b><br/>
-      <sub>SaaS de gestão e agendamento para barbearias.</sub><br/>
-      <sub><code>TypeScript</code></sub>
+      <b>🌎 <a href="https://github.com/Caio-Aranda/aspnet-cidades-api">aspnet-cidades-api</a></b><br/>
+      <sub>API REST com importação de CSV, CRUD e OpenAPI.</sub><br/>
+      <sub><code>C#</code> <code>.NET 10</code> <code>MySQL</code></sub>
     </td>
     <td width="50%" valign="top">
       <b>🕷️ <a href="https://github.com/Caio-Aranda/SpiderMan-LandingPage">SpiderMan-LandingPage</a></b><br/>
