@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="40" viewBox="0 0 150 40">
+  <rect x="0.5" y="0.5" width="149" height="39" rx="9" fill="#21262d" stroke="#3d444d"/>
+  <rect x="14" y="12" width="22" height="16" rx="3" fill="none" stroke="#e6edf3" stroke-width="2"/>
+  <path d="M15 14 L25 21.5 L35 14" fill="none" stroke="#e6edf3" stroke-width="2" stroke-linejoin="round"/>
+  <text x="46" y="25.5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3">E-mail</text>
+</svg>
